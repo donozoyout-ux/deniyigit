@@ -1,0 +1,5 @@
+{
+  "name": "BetMaster AI",
+  "description": "AI-powered sports betting analysis and match discovery tool using Gemini Search.",
+  "requestFramePermissions": []
+}
